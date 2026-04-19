@@ -1,0 +1,56 @@
+
+# ---------------- Python ----------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# ---------------- Virtual env ----------------
+.venv/
+venv/
+ENV/
+env/
+
+# ---------------- Poetry ----------------
+.poetry/
+poetry.lock.orig
+
+# ---------------- IDE ----------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------------- OS ----------------
+.DS_Store
+Thumbs.db
+
+# ---------------- Project data ----------------
+results/
+*.csv
+
+# ---------------- Logs ----------------
+*.log
+logs/
+
+# ---------------- Env files ----------------
+.env
+.env.local
+.env.*
+
+# ---------------- Docker ----------------
+docker-compose.override.yml
+
+# ---------------- Testing ----------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------- Coverage ----------------
+htmlcov/
+.coverage
+coverage.xml
+
+# ---------------- Misc ----------------
+*.sqlite3
